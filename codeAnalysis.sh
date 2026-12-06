@@ -21,7 +21,7 @@ function checkDependencies() {
   fi
 
   if [ -z "$JQ_CMD" ]; then
-    echo "curl is not installed! Please install it first to continue!"
+    echo "jq is not installed! Please install it first to continue!"
 
     exit 1
   fi
