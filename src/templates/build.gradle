@@ -39,6 +39,11 @@ jacoco {
 }
 
 group = "${buildPackage}"
+
+base {
+    archivesName = "${buildName}"
+}
+
 version = "${buildVersion}"
 
 sonar {
@@ -84,9 +89,9 @@ sourceSets {
 }
 
 dependencies {
-    implementation("br.com.concepting:framework:3.11.6:all")
+    implementation("br.com.concepting:framework:3.11.8:all")
 
-    annotationProcessor("br.com.concepting:framework:3.11.6:all")
+    annotationProcessor("br.com.concepting:framework:3.11.8:all")
 
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.mockito:mockito-core:5.21.0")
