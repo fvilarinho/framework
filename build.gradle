@@ -34,6 +34,11 @@ jacoco {
 }
 
 group = "${buildPackage}"
+
+base {
+    archivesName = "${buildName}"
+}
+
 version = "${buildVersion}"
 
 sonar {

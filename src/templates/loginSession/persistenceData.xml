@@ -38,6 +38,9 @@
 		insert into @{openQuote}userGroup@{closeQuote} (userId, groupId) select 3, 1 where not exists (select 1 from @{openQuote}userGroup@{closeQuote} where userId = 3 and groupId = 1);
 
 		insert into @{openQuote}groupObject@{closeQuote} (groupId, objectId) select 1, 1 where not exists (select 1 from @{openQuote}groupObject@{closeQuote} where groupId = 1 and objectId = 1);
+		insert into @{openQuote}groupObject@{closeQuote} (groupId, objectId) select 1, 4 where not exists (select 1 from @{openQuote}groupObject@{closeQuote} where groupId = 1 and objectId = 4);
+		insert into @{openQuote}groupObject@{closeQuote} (groupId, objectId) select 1, 5 where not exists (select 1 from @{openQuote}groupObject@{closeQuote} where groupId = 1 and objectId = 5);
+		insert into @{openQuote}groupObject@{closeQuote} (groupId, objectId) select 2, 5 where not exists (select 1 from @{openQuote}groupObject@{closeQuote} where groupId = 2 and objectId = 5);
 
 		insert into @{openQuote}systemModuleExclusionUrls@{closeQuote} (systemModuleId, urlId) select 1, 8 where not exists (select 1 from @{openQuote}systemModuleExclusionUrls@{closeQuote} where systemModuleId = 1 and urlId = 8);
 		insert into @{openQuote}systemModuleExclusionUrls@{closeQuote} (systemModuleId, urlId) select 1, 9 where not exists (select 1 from @{openQuote}systemModuleExclusionUrls@{closeQuote} where systemModuleId = 1 and urlId = 9);
