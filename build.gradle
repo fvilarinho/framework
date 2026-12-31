@@ -2,7 +2,7 @@ plugins {
     id "java"
     id "maven-publish"
     id "jacoco"
-    id "org.sonarqube" version "7.0.1.6134"
+    id "org.sonarqube" version "7.6.0.18749"
 }
 
 def environment = new Properties()
@@ -30,7 +30,7 @@ def sonarOrganization = (environment.getProperty("SONAR_ORGANIZATION") != null ?
 def sonarProjectKey = sonarOrganization + "_" + rootProject.name
 
 jacoco {
-    toolVersion = "0.8.13"
+    toolVersion = "0.8.16"
 }
 
 group = "${buildPackage}"
@@ -81,11 +81,11 @@ configurations.configureEach {
 
 dependencies {
     implementation("com.sun.activation:jakarta.activation:2.0.1")
-    implementation("org.apache.activemq:activemq-broker:6.2.4")
-    implementation("org.apache.activemq:activemq-client:6.2.4")
+    implementation("org.apache.activemq:activemq-broker:6.4.1")
+    implementation("org.apache.activemq:activemq-client:6.4.1")
     implementation("net.sourceforge.barbecue:barbecue:1.5-beta1")
     implementation("net.bytebuddy:byte-buddy:1.18.2")
-    implementation("commons-codec:commons-codec:1.20.0")
+    implementation("commons-codec:commons-codec:1.23.0")
     implementation("org.apache.commons:commons-dbcp2:2.14.0")
     implementation("org.apache.commons:commons-fileupload2-jakarta-servlet6:2.0.0-M4")
     implementation("org.apache.commons:commons-jexl3:3.6.1")
@@ -96,7 +96,7 @@ dependencies {
     implementation("net.sf.ehcache:ehcache:2.10.9.2")
     implementation("com.sun.mail:gimap:2.0.2")
     implementation("com.google.guava:guava:32.0.1-jre")
-    implementation("com.h2database:h2:2.4.240")
+    implementation("com.h2database:h2:2.6.260")
     implementation("org.hibernate:hibernate-core:5.6.15.Final")
     implementation("org.hibernate:hibernate-ehcache:5.6.15.Final")
     implementation("org.apache.httpcomponents:httpcore:4.4.16")
@@ -107,18 +107,18 @@ dependencies {
     implementation("com.sun.mail:jakarta.mail:2.0.2")
     implementation("com.itextpdf:itextpdf:5.5.13.4")
     implementation("com.fasterxml.jackson.core:jackson-annotations:2.22")
-    implementation("com.fasterxml.jackson.core:jackson-core:2.22.0")
-    implementation("com.fasterxml.jackson.core:jackson-databind:2.22.0")
-    implementation("com.fasterxml.jackson.datatype:jackson-datatype-hibernate5:2.22.0")
+    implementation("com.fasterxml.jackson.core:jackson-core:2.22.4")
+    implementation("com.fasterxml.jackson.core:jackson-databind:2.22.4")
+    implementation("com.fasterxml.jackson.datatype:jackson-datatype-hibernate5:2.22.4")
     implementation("net.sf.jasperreports:jasperreports:7.0.6")
     implementation("net.sf.jasperreports:jasperreports-pdf:7.0.6")
     implementation("com.google.zxing:javase:3.5.4")
     implementation("net.sf.jmimemagic:jmimemagic:0.1.5")
     implementation("jakarta.servlet.jsp.jstl:jakarta.servlet.jsp.jstl-api:3.0.1")
     implementation("org.glassfish.web:jakarta.servlet.jsp.jstl:3.0.1")
-    implementation("org.apache.logging.log4j:log4j-api:2.25.4")
-    implementation('org.apache.logging.log4j:log4j-core:2.25.4')
-    implementation("com.mysql:mysql-connector-j:9.5.0")
+    implementation("org.apache.logging.log4j:log4j-api:2.26.1")
+    implementation('org.apache.logging.log4j:log4j-core:2.26.1')
+    implementation("com.mysql:mysql-connector-j:26.10.0")
     implementation("com.squareup.okhttp3:okhttp:5.3.2")
     implementation("com.squareup.okio:okio:3.16.4")
     implementation("org.apache.poi:poi:5.5.1")
